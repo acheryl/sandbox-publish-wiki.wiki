@@ -1,1 +1,1 @@
-Welcome to the sandbox-publish-wiki wiki!
+Sandbox Wiki
