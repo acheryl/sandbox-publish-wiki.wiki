@@ -1,1 +1,0 @@
-Add footer from Wiki page directly
