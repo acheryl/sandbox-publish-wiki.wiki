@@ -1,1 +1,0 @@
-Adding footer via UI
